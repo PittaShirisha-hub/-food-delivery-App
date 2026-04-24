@@ -12,10 +12,10 @@
 
   <!-- Screen 1 -->
   <div class="card">
-    <img src="https://images.openai.com/static-rsc-4/UPd0ydKT3GOcEdr4DNbykTn0JEBYNBmzvZ18PvaKZv_dYfHKrVarCPcs6j_QITjRtzSxzccm1HA7gk3QeM12pgd_mZEdbPo_qBDZ-lBFNITU6AtwGb8bzniqD2WoKSTym2_wLh7CLicHfGni7HEFFxh_ZPlZ9IJh1uQ5KrZzv-PJmtC2l9uayKnywIzKe6rk?purpose=fullsize" alt="Pizza">
+    <img src="https://images.openai.com/static-rsc-4/aTtOphgN9Y-WeXQGq1J4i7PZ4fcHE2YbB2PuIpg1OI1Y145tZ5Z9t-1abrYejYB4_lhj2mq_MU7BQobqzuFLp4ni4oHJFjYgpoANM9fDIG2M5AcJciCz7DGmvs7h-klU6SYcPw2CH-bgp4lIc7d_EEk7QvqgAN_oR9ujVzPyl-9hQgb-slJXRyEuQ5OhR-FX?purpose=inline" alt="Pizza">
     <h2>Pizza</h2>
     <p>₹200</p>
-    <button>Add to Cart</button>
+    <button onclick="addToCart()">Add to Cart</button>
   </div>
 
   <!-- Screen 2 -->
@@ -24,20 +24,26 @@
     <h2>Pizza</h2>
     <p>₹200</p>
     <p class="desc">Delicious cheese pizza 🍕</p>
-    <button>Add to Cart</button>
+    <button onclick="addToCart()">Add to Cart</button>
   </div>
 
-  <!-- Screen 3 -->
+  <!-- Screen 3 (DYNAMIC CART) -->
   <div class="card">
     <img src="C:\Users\pshir\Downloads\CH21wpeOkV7e5Ln5Z2kQZQKbWfCkB-cNaq-hRb7VqHaClUJeu58j5RQQmvtebh_gzwP4SlyZmhgS9A6nrYAt_W-gAz8ea1fCsmKeimhA0u6e-p-k-dRCZ2YH6zcMtBk7Uj7GtD8vlX9tsUGtT4aIOp5KQGGecPN2KhxrN11qt__uIrUPatlb7S8a0Hn8aHXX.jpg" alt="Pizza">
-    <h2>Pizza</h2>
+
     <h2>Your Cart</h2>
-    <p>Pizza - ₹200</p>
-    <p>Total: ₹200</p>
+
+    <div id="cartItems"></div>
+
+    <p id="total"></p>
+
     <button>Checkout</button>
   </div>
 
 </div>
+
+<!-- ✅ SCRIPT AT BOTTOM -->
+<script src="script.js"></script>
 
 </body>
 </html>
